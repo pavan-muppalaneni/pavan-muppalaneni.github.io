@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pavan Kumar Muppalaneni | ServiceNow Developer, Administrator & Trainer</title>
+  <meta name="description" content="Pavan Kumar Muppalaneni — 5× ServiceNow-certified Developer & Administrator (CSA, CAD, CIS-ITSM, CIS-HRSD, CIS-DF). ITSM, Service Catalog, HRSD, Flow Designer, integrations and corporate training with Vagdevi Technologies. Hyderabad, India.">
+  <meta name="keywords" content="ServiceNow Developer, ServiceNow Administrator, ITSM, HRSD, Service Catalog, Flow Designer, ServiceNow Trainer, Hyderabad, CSA, CAD, CIS-ITSM, CIS-HRSD">
+  <meta name="author" content="Pavan Kumar Muppalaneni">
+  <meta name="theme-color" content="#04121c">
+  <meta property="og:title" content="Pavan Kumar Muppalaneni | ServiceNow Developer & Trainer">
+  <meta property="og:description" content="5× ServiceNow certified. ITSM, Service Catalog, HRSD and platform automation — building solutions and training the next generation of ServiceNow professionals.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2304121c'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='800' font-size='28' fill='%2362d84e'>PK</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow glow-1" aria-hidden="true"></div>
+  <div class="bg-glow glow-2" aria-hidden="true"></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Pavan Kumar Muppalaneni — home">
+        <span class="brand-mark">PK</span>
+        <span class="brand-text">pavan<span class="accent">.</span>now</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#services">Services</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#training">Training</a>
+        <a href="#contact" class="nav-cta">Hire me <span aria-hidden="true">→</span></a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <div class="status-pill"><span class="live-dot"></span> Open to ServiceNow roles &amp; freelance projects</div>
+        <h1>
+          <span class="hero-name">Pavan Kumar Muppalaneni</span>
+          <span class="hero-title">I build <span class="grad shimmer">ServiceNow</span><br>solutions that<span class="rotator-line"><span class="rotator" id="rotator">ship to production.</span><span class="type-caret" aria-hidden="true"></span></span></span>
+        </h1>
+        <p class="hero-lead">ServiceNow <strong>Developer &amp; Administrator</strong> with <strong>5+ years</strong> in enterprise IT and <strong>4+ years</strong> on the platform — delivering ITSM, Service Catalog, HRSD and workflow automation for global enterprise clients. <strong>5× ServiceNow certified</strong> and a trainer at <strong>Vagdevi Technologies</strong>.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Let's work together <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="assets/Pavan_Muppalaneni_Resume.pdf" target="_blank" rel="noopener"><span aria-hidden="true">↓</span> Download résumé</a>
+          <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" title="Turn typing sound on or off"><span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="sound-label">Sound off</span></button>
+        </div>
+        <ul class="hero-badges" aria-label="Certifications">
+          <li>CSA</li><li>CAD</li><li>CIS-ITSM</li><li>CIS-HRSD</li><li>CIS-DF</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="code-window">
+          <div class="cw-bar">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <span class="cw-file">Script Include · <b>DeveloperSurvivalKit</b>.js</span>
+          </div>
+<pre class="cw-code"><code><span class="ln">1</span><span class="c">// Mission-critical. Do not remove. Ever.</span>
+<span class="ln">2</span><span class="k">var</span> dev = <span class="k">new</span> <span class="t">GlideRecord</span>(<span class="s">'u_developer'</span>);
+<span class="ln">3</span>dev.<span class="f">addQuery</span>(<span class="s">'coffee_level'</span>, <span class="s">'&lt;'</span>, <span class="n">10</span>);
+<span class="ln">4</span>dev.<span class="f">query</span>();
+<span class="ln">5</span><span class="k">while</span> (dev.<span class="f">next</span>()) {
+<span class="ln">6</span>  dev.mood = <span class="s">'zombie'</span>;  <span class="c">// TODO: fix before stand-up</span>
+<span class="ln">7</span>  <span class="t">gs</span>.<span class="f">eventQueue</span>(<span class="s">'coffee.emergency'</span>, dev);
+<span class="ln">8</span>}
+<span class="ln">9</span><span class="k">if</span> (today == <span class="s">'Friday'</span> &amp;&amp; change.state == <span class="s">'deploy'</span>) {
+<span class="ln">10</span>  <span class="t">gs</span>.<span class="f">addErrorMessage</span>(<span class="s">'Not today. Go home. 🍕'</span>);
+<span class="ln">11</span>  current.<span class="f">setAbortAction</span>(<span class="k">true</span>);
+<span class="ln">12</span>}<span class="caret"></span></code></pre>
+          <div class="cw-status"><span><span class="ok">●</span> 0 bugs · 1 coffee emergency</span><span class="cw-env">PROD-safe ✓</span></div>
+        </div>
+        <div class="float-card fc-1"><span class="fc-icon green">✓</span><div><b>5 Certifications</b><small>CSA · CAD · CIS ×3</small></div></div>
+        <div class="float-card fc-2"><span class="fc-icon red">◆</span><div><b>Trainer</b><small>Vagdevi Technologies</small></div></div>
+        <div class="float-card fc-3"><span class="fc-icon blue">⇄</span><div><b>ITSM · HRSD · Catalog</b><small>Enterprise delivery</small></div></div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats wrap" aria-label="Highlights">
+      <div class="stat"><div class="stat-num"><span data-count="5">5</span>+</div><div class="stat-label">Years in enterprise IT</div></div>
+      <div class="stat"><div class="stat-num"><span data-count="4">4</span>+</div><div class="stat-label">Years on ServiceNow</div></div>
+      <div class="stat"><div class="stat-num"><span data-count="5">5</span>×</div><div class="stat-label">ServiceNow certifications</div></div>
+      <div class="stat"><div class="stat-num"><span data-count="3">3</span></div><div class="stat-label">Enterprise client programs</div></div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-fade"></div>
+      <div class="marquee-track">
+        <span>Incident</span><i>✦</i><span>Problem</span><i>✦</i><span>Change</span><i>✦</i><span>Service Catalog</span><i>✦</i><span>Flow Designer</span><i>✦</i><span>HR Service Delivery</span><i>✦</i><span>Employee Center</span><i>✦</i><span>GlideRecord</span><i>✦</i><span>Script Includes</span><i>✦</i><span>REST API</span><i>✦</i><span>Import Sets</span><i>✦</i><span>CMDB</span><i>✦</i><span>ACLs</span><i>✦</i><span>Now Assist</span><i>✦</i>
+        <span>Incident</span><i>✦</i><span>Problem</span><i>✦</i><span>Change</span><i>✦</i><span>Service Catalog</span><i>✦</i><span>Flow Designer</span><i>✦</i><span>HR Service Delivery</span><i>✦</i><span>Employee Center</span><i>✦</i><span>GlideRecord</span><i>✦</i><span>Script Includes</span><i>✦</i><span>REST API</span><i>✦</i><span>Import Sets</span><i>✦</i><span>CMDB</span><i>✦</i><span>ACLs</span><i>✦</i><span>Now Assist</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section wrap" id="about">
+      <header class="sec-head reveal">
+        <span class="sec-tag">01 — About</span>
+        <h2>Developer's precision.<br><span class="grad">Trainer's clarity.</span></h2>
+      </header>
+      <div class="about-grid">
+        <div class="card about-main reveal">
+          <p class="lead-statement">I take business requirements from stakeholders and turn them into <span class="hl">maintainable, secure, production-ready</span> ServiceNow solutions.</p>
+          <p>Over the last four years on the platform I have worked across the full delivery cycle — gathering requirements, designing the solution approach, building in development, validating, promoting through Update Sets to production, and demonstrating completed functionality to end users.</p>
+          <p>My core is <strong>ITSM</strong> (Incident, Problem, Change, Request, Knowledge, SLAs) and <strong>Service Catalog</strong>, with a specialization in <strong>HR Service Delivery</strong>. I'm equally comfortable on the scripting side — Business Rules, Script Includes, GlideAjax — and in Flow Designer, ACLs, integrations and data loads.</p>
+          <p>Alongside delivery, I train aspiring ServiceNow professionals at <strong>Vagdevi Technologies</strong>, which keeps my fundamentals sharp and my explanations simple.</p>
+        </div>
+        <div class="about-side">
+          <div class="card mini reveal">
+            <span class="mini-k">Based in</span><b>Hyderabad, India</b><small>Open to on-site, hybrid &amp; remote</small>
+          </div>
+          <div class="card mini reveal">
+            <span class="mini-k">Core focus</span><b>ITSM · Catalog · HRSD</b><small>Development, administration &amp; automation</small>
+          </div>
+          <div class="card mini reveal">
+            <span class="mini-k">Education</span><b>B.Tech, ECE</b><small>Koneru Lakshmaiah Education Foundation · CGPA 8.0</small>
+          </div>
+          <div class="card mini reveal">
+            <span class="mini-k">Currently exploring</span><b>ServiceNow AI Platform</b><small>Now Assist, AI Agents &amp; agentic workflows</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CERTIFICATIONS ============ -->
+    <section class="section wrap" id="certifications">
+      <header class="sec-head reveal">
+        <span class="sec-tag">02 — Certifications</span>
+        <h2>Five ServiceNow certifications.<br><span class="grad">Verified platform depth.</span></h2>
+      </header>
+      <div class="cert-grid">
+        <article class="cert reveal"><div class="cert-code">CSA</div><h3>Certified System Administrator</h3><p>Platform configuration, users &amp; groups, data model, security and administration.</p></article>
+        <article class="cert reveal"><div class="cert-code">CAD</div><h3>Certified Application Developer</h3><p>Scoped applications, server &amp; client scripting, automation and application security.</p></article>
+        <article class="cert reveal"><div class="cert-code">CIS-ITSM</div><h3>Implementation Specialist – IT Service Management</h3><p>Incident, Problem, Change, Request, Knowledge and SLA implementation.</p></article>
+        <article class="cert reveal"><div class="cert-code">CIS-HRSD</div><h3>Implementation Specialist – HR Service Delivery</h3><p>HR cases, services, COEs, HR criteria, lifecycle events and Employee Center.</p></article>
+        <article class="cert reveal"><div class="cert-code">CIS-DF</div><h3>Implementation Specialist – Data Foundations</h3><p>CMDB, CSDM and data quality foundations that power reliable service operations.</p></article>
+        <article class="cert cert-cta reveal"><div class="cert-code">+</div><h3>Verify my credentials</h3><p>Credential IDs available on request or via LinkedIn.</p><a class="link-arrow" href="https://www.linkedin.com/in/muppalanenipavankumar/" target="_blank" rel="noopener">View on LinkedIn ↗</a></article>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section wrap" id="services">
+      <header class="sec-head split reveal">
+        <div>
+          <span class="sec-tag">03 — Services</span>
+          <h2>How I can help<br><span class="grad">your ServiceNow platform.</span></h2>
+        </div>
+        <p class="sec-intro">For hiring teams, consulting partners and organizations who need dependable ServiceNow delivery or team upskilling.</p>
+      </header>
+      <div class="svc-grid">
+        <article class="card svc reveal"><span class="svc-num">01</span><div class="svc-icon">⚙</div><h3>ITSM Implementation &amp; Enhancements</h3><p>Incident, Problem, Change, Request and Knowledge configured around your process — forms, UI/Data Policies, assignment logic, SLAs with schedules, notifications and reporting.</p></article>
+        <article class="card svc reveal"><span class="svc-num">02</span><div class="svc-icon">▤</div><h3>Service Catalog &amp; Flow Designer</h3><p>Catalog items, order guides, record producers, variable sets and catalog client scripts — with approvals and fulfillment automated in Flow Designer and subflows.</p></article>
+        <article class="card svc reveal"><span class="svc-num">03</span><div class="svc-icon">◎</div><h3>HR Service Delivery</h3><p>HR services, templates, topic categories, COE security and restriction policies, HR criteria, lifecycle events and Employee Center experiences.</p></article>
+        <article class="card svc reveal"><span class="svc-num">04</span><div class="svc-icon">{ }</div><h3>Custom Development &amp; Scripting</h3><p>Business Rules, Script Includes, GlideAjax, UI Actions, Scheduled Jobs and custom applications — written to be readable, upgrade-safe and testable.</p></article>
+        <article class="card svc reveal"><span class="svc-num">05</span><div class="svc-icon">⇄</div><h3>Integrations &amp; Data Loads</h3><p>Inbound and outbound REST integrations, plus bulk data loading with Data Sources, Import Sets and Transform Maps for CSV, Excel and XML.</p></article>
+        <article class="card svc reveal"><span class="svc-num">06</span><div class="svc-icon">✚</div><h3>Platform Health &amp; Upgrades</h3><p>Instance Health Scan remediation, Store application upgrades, Update Set management and root-cause analysis for recurring platform issues.</p></article>
+        <article class="card svc svc-wide reveal"><span class="svc-num">07</span><div class="svc-icon red">◆</div><div><h3>Corporate &amp; Individual ServiceNow Training</h3><p>Structured, hands-on programs in Administration, Development, ITSM and Service Catalog — taught through a continuous real-world project scenario, delivered with Vagdevi Technologies.</p></div><a class="btn btn-ghost sm" href="#training">Training details →</a></article>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section wrap" id="skills">
+      <header class="sec-head reveal">
+        <span class="sec-tag">04 — Toolkit</span>
+        <h2>Technical <span class="grad">stack.</span></h2>
+      </header>
+      <div class="skills reveal">
+        <div class="skill-tabs" role="tablist" aria-label="Skill categories">
+          <button class="tab active" role="tab" aria-selected="true" data-tab="itsm">ITSM</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="dev">Development</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="auto">Automation</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="catalog">Catalog</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="hrsd">HRSD</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="admin">Admin &amp; CMDB</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="int">Integrations</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="ai">AI &amp; CSM</button>
+        </div>
+        <div class="card skill-panel" role="tabpanel" aria-label="Skills">
+          <div class="chips active" data-panel="itsm"><span>Incident Management</span><span>Problem Management</span><span>Change Management</span><span>Request Management</span><span>Knowledge Management</span><span>SLA Management</span></div>
+          <div class="chips" data-panel="dev"><span>JavaScript</span><span>Business Rules</span><span>Client Scripts</span><span>Script Includes</span><span>UI Policies</span><span>UI Actions</span><span>Scheduled Jobs</span><span>GlideRecord</span><span>GlideAggregate</span><span>GlideAjax</span><span>GlideForm</span><span>GlideSystem</span></div>
+          <div class="chips" data-panel="auto"><span>Flow Designer</span><span>Subflows</span><span>Workflow Automation</span><span>Approvals</span><span>Events</span><span>Email Notifications</span><span>Inbound Email Actions</span></div>
+          <div class="chips" data-panel="catalog"><span>Catalog Items</span><span>Order Guides</span><span>Record Producers</span><span>Variables</span><span>Variable Sets</span><span>Catalog Client Scripts</span><span>Catalog UI Policies</span><span>Request Fulfillment</span></div>
+          <div class="chips" data-panel="hrsd"><span>HR Case Management</span><span>HR Services</span><span>COE Configuration</span><span>HR Profiles</span><span>HR Criteria</span><span>Lifecycle Events</span><span>HR Service Catalog</span><span>Employee Center</span><span>HRSD Workflows</span></div>
+          <div class="chips" data-panel="admin"><span>Users, Groups &amp; Roles</span><span>Forms &amp; Lists</span><span>Dictionary</span><span>ACLs</span><span>Update Sets</span><span>Reports</span><span>Dashboards</span><span>Custom Applications</span><span>CMDB &amp; CI Classes</span><span>CI Relationships</span><span>Data Quality / Duplicate CIs</span></div>
+          <div class="chips" data-panel="int"><span>REST API</span><span>REST Messages</span><span>GET · POST · PUT · PATCH · DELETE</span><span>JSON</span><span>Headers &amp; Authentication</span><span>Inbound / Outbound REST</span><span>API Testing</span><span>Data Sources</span><span>Import Sets</span><span>Transform Maps</span></div>
+          <div class="chips" data-panel="ai"><span>ServiceNow AI Platform</span><span>Now Assist</span><span>AI Agents</span><span>Agentic AI Concepts</span><span>CSM Accounts &amp; Contacts</span><span>CSM Case Management</span><span>Assignment &amp; Routing</span><span>Entitlements</span><span>Customer Service Portal</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section wrap" id="experience">
+      <header class="sec-head split reveal">
+        <div>
+          <span class="sec-tag">05 — Experience</span>
+          <h2>Enterprise <span class="grad">delivery.</span></h2>
+        </div>
+        <p class="sec-intro"><strong>Tata Consultancy Services</strong> · System Engineer · Apr 2021 – Nov 2026<br>Three client programs, growing from support to full-cycle ServiceNow development.</p>
+      </header>
+
+      <div class="timeline">
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="card tl-card">
+            <div class="tl-top">
+              <div><span class="tl-date">Jun 2024 – Nov 2026</span><h3>ServiceNow Developer</h3><div class="tl-org">Global electronics manufacturer · <em>Internal enterprise employee portal</em></div></div>
+              <span class="tl-badge">ITSM · HRSD</span>
+            </div>
+            <ul>
+              <li>Gathered requirements from client stakeholders, translated them into solution approaches and demonstrated completed functionality to end users.</li>
+              <li>Delivered ITSM <strong>Service Catalog enhancements</strong> on the internal enterprise portal through the full development-to-production process.</li>
+              <li>Configured <strong>HR Services, HR templates, Topic Categories, Topic Details and Record Producers</strong> to streamline HR Service Delivery.</li>
+              <li>Implemented <strong>Employee Relations COE security</strong> and restriction policies, User Criteria and ACLs to enforce controlled access to HR data.</li>
+              <li>Contributed to <strong>ServiceNow Store application upgrades</strong> and <strong>Instance Health Scan</strong> remediation.</li>
+              <li>Investigated platform and integration issues, including CMDB / SolarWinds data concerns, and led root-cause analysis.</li>
+            </ul>
+            <div class="chip-row"><span>Service Catalog</span><span>HRSD</span><span>COE Security</span><span>ACLs</span><span>Health Scan</span><span>CMDB</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="card tl-card">
+            <div class="tl-top">
+              <div><span class="tl-date">Dec 2022 – May 2024</span><h3>ServiceNow Developer / Administrator</h3><div class="tl-org">US banking &amp; financial services client · <em>Healthcare benefits web portal</em></div></div>
+              <span class="tl-badge">ITSM · Dev</span>
+            </div>
+            <ul>
+              <li>Implemented and enhanced <strong>Incident, Problem and Change</strong> — forms, layouts, related lists, UI Policies, Data Policies and Client Scripts.</li>
+              <li>Configured <strong>response and resolution SLAs</strong> with schedules; built knowledge bases and articles for Change Management.</li>
+              <li>Developed <strong>Service Catalog items</strong> with variables and variable sets, automating fulfillment with workflows.</li>
+              <li>Built Business Rules, Script Includes, UI Actions and Scheduled Jobs using <strong>GlideRecord, GlideAggregate, GlideSystem</strong>; client-side with GlideForm, GlideUser and <strong>GlideAjax</strong>.</li>
+              <li>Handled REST-based data exchange and bulk loads via <strong>Data Sources, Import Sets and Transform Maps</strong> (XML, Excel, CSV).</li>
+              <li>Administered users, groups and roles; managed <strong>Update Set</strong> retrieval, merging and promotion; supported instance upgrades in Agile scrum.</li>
+            </ul>
+            <div class="chip-row"><span>ITSM</span><span>SLAs</span><span>Knowledge</span><span>Scripting</span><span>Import Sets</span><span>Update Sets</span></div>
+          </div>
+        </article>
+
+        <article class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="card tl-card">
+            <div class="tl-top">
+              <div><span class="tl-date">Apr 2021 – Nov 2022</span><h3>Junior Developer</h3><div class="tl-org">US banking &amp; financial services client · <em>Healthcare automation platform</em></div></div>
+              <span class="tl-badge">Support</span>
+            </div>
+            <ul>
+              <li>Maintained application components, fixed bugs and resolved production issues to keep services stable.</li>
+              <li>Performed root-cause analysis for recurring issues and pre/post-deployment sanity testing for critical integrations.</li>
+              <li>Supported maintenance-window activities and knowledge transfer for team members.</li>
+            </ul>
+            <div class="chip-row"><span>Production Support</span><span>RCA</span><span>Release Testing</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ WORK / CASE STUDIES ============ -->
+    <section class="section wrap" id="work">
+      <header class="sec-head split reveal">
+        <div>
+          <span class="sec-tag">06 — Selected work</span>
+          <h2>Problems solved.<br><span class="grad">Solutions delivered.</span></h2>
+        </div>
+        <p class="sec-intro">Delivery highlights from client engagements, described at a level that respects client confidentiality.</p>
+      </header>
+      <div class="filters reveal" role="group" aria-label="Filter work">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="itsm">ITSM</button>
+        <button class="filter" data-filter="hrsd">HRSD</button>
+        <button class="filter" data-filter="data">Data &amp; Platform</button>
+      </div>
+      <div class="work-grid">
+        <article class="card work reveal" data-category="itsm">
+          <div class="work-visual v-green"><span class="wv-label">SERVICE CATALOG</span><div class="wv-flow"><b>Request</b><i>→</i><b>Approval</b><i>→</i><b>Fulfil</b></div></div>
+          <div class="work-body">
+            <span class="work-client">Electronics manufacturer · Portal</span>
+            <h3>Enterprise portal catalog enhancements</h3>
+            <dl><dt>Challenge</dt><dd>Business teams needed catalog changes delivered reliably on an internal enterprise portal.</dd><dt>Approach</dt><dd>Gathered requirements with stakeholders, built and validated in development, promoted to production and demoed to end users.</dd></dl>
+            <div class="chip-row"><span>Catalog Items</span><span>Variables</span><span>Update Sets</span></div>
+          </div>
+        </article>
+        <article class="card work reveal" data-category="hrsd">
+          <div class="work-visual v-red"><span class="wv-label">HRSD SECURITY</span><div class="wv-lock">🔒<small>ER COE · Restricted</small></div></div>
+          <div class="work-body">
+            <span class="work-client">Electronics manufacturer · HRSD</span>
+            <h3>Employee Relations COE access control</h3>
+            <dl><dt>Challenge</dt><dd>Sensitive Employee Relations data had to be visible only to the right HR agents.</dd><dt>Approach</dt><dd>Implemented COE security and restriction policies, User Criteria and ACLs for controlled access to HR data.</dd></dl>
+            <div class="chip-row"><span>COE Security</span><span>User Criteria</span><span>ACLs</span></div>
+          </div>
+        </article>
+        <article class="card work reveal" data-category="hrsd">
+          <div class="work-visual v-indigo"><span class="wv-label">HR SERVICES</span><div class="wv-flow"><b>Topic</b><i>→</i><b>HR Service</b><i>→</i><b>Case</b></div></div>
+          <div class="work-body">
+            <span class="work-client">Electronics manufacturer · HRSD</span>
+            <h3>HR service configuration</h3>
+            <dl><dt>Challenge</dt><dd>Employees needed a clear, consistent way to raise HR requests.</dd><dt>Approach</dt><dd>Configured HR Services, HR templates, Topic Categories, Topic Details and Record Producers.</dd></dl>
+            <div class="chip-row"><span>HR Services</span><span>Record Producers</span><span>Templates</span></div>
+          </div>
+        </article>
+        <article class="card work reveal" data-category="itsm">
+          <div class="work-visual v-blue"><span class="wv-label">ITSM + SLA</span><div class="wv-sla"><span style="--w:78%"></span><small>Resolution SLA · 78%</small></div></div>
+          <div class="work-body">
+            <span class="work-client">US banking client · ITSM</span>
+            <h3>ITSM process &amp; SLA implementation</h3>
+            <dl><dt>Challenge</dt><dd>Incident, Problem and Change needed tighter process control and measurable service levels.</dd><dt>Approach</dt><dd>Enhanced forms and policies, configured response and resolution SLAs with schedules, and built Change knowledge bases.</dd></dl>
+            <div class="chip-row"><span>Incident</span><span>Change</span><span>SLA Schedules</span></div>
+          </div>
+        </article>
+        <article class="card work reveal" data-category="data">
+          <div class="work-visual v-teal"><span class="wv-label">DATA LOADS</span><div class="wv-flow"><b>CSV/XML</b><i>→</i><b>Import Set</b><i>→</i><b>Target</b></div></div>
+          <div class="work-body">
+            <span class="work-client">US banking client · Data</span>
+            <h3>Bulk data import pipeline</h3>
+            <dl><dt>Challenge</dt><dd>Recurring data from XML, Excel and CSV sources had to land cleanly in platform tables.</dd><dt>Approach</dt><dd>Built Data Sources, Import Sets and Transform Maps alongside REST-based data exchange.</dd></dl>
+            <div class="chip-row"><span>Data Sources</span><span>Transform Maps</span><span>REST</span></div>
+          </div>
+        </article>
+        <article class="card work reveal" data-category="data">
+          <div class="work-visual v-amber"><span class="wv-label">PLATFORM HEALTH</span><div class="wv-scan"><span>Health Scan</span><b>Findings ↓</b></div></div>
+          <div class="work-body">
+            <span class="work-client">Electronics manufacturer · Platform</span>
+            <h3>Health Scan remediation &amp; upgrades</h3>
+            <dl><dt>Challenge</dt><dd>Platform needed to stay upgrade-safe with Store apps current and best-practice findings addressed.</dd><dt>Approach</dt><dd>Contributed to Store application upgrades, remediated Health Scan findings and ran RCA on CMDB / SolarWinds data issues.</dd></dl>
+            <div class="chip-row"><span>Health Scan</span><span>Store Apps</span><span>CMDB</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ TRAINING ============ -->
+    <section class="section wrap" id="training">
+      <div class="train-panel reveal">
+        <div class="train-copy">
+          <img class="vt-logo" src="assets/vagdevi-logo-light.png" alt="Vagdevi Technologies" width="1200" height="372">
+          <span class="sec-tag">07 — Training</span>
+          <h2>Build skills.<br><span class="grad-warm">Build careers.</span></h2>
+          <p>As a ServiceNow trainer with <strong>Vagdevi Technologies</strong>, I teach the <em>why</em> behind every concept — then students practise the <em>how</em> on a continuous, real-world project: <strong>Vagdevi Equipment Services (VES)</strong>, built end-to-end on ServiceNow ITSM.</p>
+          <p>Every module is taught from the same delivery experience I bring to enterprise clients: requirements, configuration, scripting, testing and interview readiness.</p>
+          <div class="hero-actions">
+            <a class="btn btn-warm" href="https://www.vagdevitechnologies.com/" target="_blank" rel="noopener">Explore courses ↗</a>
+            <a class="btn btn-ghost" href="#contact">Corporate training enquiry</a>
+          </div>
+        </div>
+        <div class="train-topics">
+          <div class="mini-k">Programs I teach</div>
+          <div class="topic"><span>01</span><b>ServiceNow Administration</b><small>CSA-aligned</small></div>
+          <div class="topic"><span>02</span><b>ServiceNow Development &amp; JavaScript</b><small>CAD-aligned</small></div>
+          <div class="topic"><span>03</span><b>ITSM &amp; Service Catalog</b><small>CIS-ITSM-aligned</small></div>
+          <div class="topic"><span>04</span><b>Flow Designer &amp; Automation</b><small>Hands-on labs</small></div>
+          <div class="topic"><span>05</span><b>Integrations, Import Sets &amp; CMDB</b><small>Real-time project</small></div>
+          <div class="topic"><span>06</span><b>Interview Preparation</b><small>Scenario-based</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section wrap" id="contact">
+      <div class="contact-panel reveal">
+        <span class="sec-tag center">08 — Contact</span>
+        <h2>Have a role, a project<br>or a team to <span class="grad">upskill?</span></h2>
+        <p>I'm open to full-time ServiceNow Developer / Administrator roles, freelance and contract work, and corporate training engagements. I usually reply within 24 hours.</p>
+        <div class="contact-cards">
+          <a class="contact-card" href="mailto:pavan.muppalaneni18@gmail.com?subject=ServiceNow%20opportunity">
+            <span class="cc-k">Email</span><b>pavan.muppalaneni18@gmail.com</b><small>Best for roles &amp; projects</small>
+          </a>
+          <a class="contact-card" href="https://www.linkedin.com/in/muppalanenipavankumar/" target="_blank" rel="noopener">
+            <span class="cc-k">LinkedIn</span><b>in/muppalanenipavankumar</b><small>Connect &amp; verify credentials</small>
+          </a>
+          <a class="contact-card" href="https://www.vagdevitechnologies.com/" target="_blank" rel="noopener">
+            <span class="cc-k">Training</span><b>vagdevitechnologies.com</b><small>Courses &amp; corporate batches</small>
+          </a>
+        </div>
+        <div class="hero-actions center">
+          <button class="btn btn-primary" id="copyEmail" data-email="pavan.muppalaneni18@gmail.com">Copy email address</button>
+          <a class="btn btn-ghost" href="assets/Pavan_Muppalaneni_Resume.pdf" target="_blank" rel="noopener">↓ Download résumé</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <a class="brand" href="#home"><span class="brand-mark">PK</span><span class="brand-text">pavan<span class="accent">.</span>now</span></a>
+    <p>© <span id="year"></span> Pavan Kumar Muppalaneni · Hyderabad, India<br><small>ServiceNow is a trademark of ServiceNow, Inc. This is an independent personal portfolio.</small></p>
+    <a href="#home" class="to-top">Back to top ↑</a>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
